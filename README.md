@@ -7,15 +7,15 @@ builds; project source code is maintained separately.
 
 | Folder | Firmware for |
 |---|---|
-| [`releases/vX.Y.Z/`](releases/) | StayTuned on the ESP32 hardware |
+| [`releases/staytuned/`](releases/staytuned/) | StayTuned on the ESP32 hardware |
 | [`releases/controller/`](releases/controller/) | StayTuned on the StayTuned Controller board (ESP32-S3) |
 | [`releases/rf-board/`](releases/rf-board/) | [RF Board](https://www.hastruptech.dk/projects/rf-board/) (PIC18F27Q43), see [below](#rf-board) |
 
 ## Downloading
 
-Each version lives in its own folder under
-[`releases/`](releases/), named after its tag (e.g. `releases/v1.1.21/`),
-containing:
+Each version lives in its own folder, named after its tag. For StayTuned on the
+ESP32 hardware, for example, [`releases/staytuned/v1.1.36/`](releases/staytuned/v1.1.36/)
+contains:
 
 - `firmware-X.Y.Z.bin` — the firmware binary
 - `USER_GUIDE.md` — the user guide matching that version
