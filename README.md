@@ -21,9 +21,30 @@ contains:
 - `USER_GUIDE.md` — the user guide matching that version
 - `RELEASE_NOTES.md` — what changed in that version
 
+For the StayTuned Controller board, the firmware is called
+`staytuned-X.Y.Z.bin` (`staytuned-controller-firmware-X.Y.Z.bin` up to
+v2.0.19), and the folder also has the guides as PDF files.
+
 The newest folder (highest version number) is the latest release.
 
 ## Installing
+
+### StayTuned Controller board
+
+From **v2.0.20**, the tuner can download new firmware itself, for the tuner and
+for the RF Board. It needs WiFi with internet access and an SD card.
+
+1. Open the gear menu → **About** → **Check updates**.
+2. If there is a new version, tap **Download**. The files are saved on the SD
+   card.
+3. Go back to **About**, tap **Tuner FW** or **RF Board FW**, select the file
+   and confirm. If both are new, install the tuner firmware first.
+
+Without WiFi, or with an older version: copy the `.bin` file onto the root of
+the SD card and select it with **About** → **Tuner FW** (**Update Firmware**
+before v2.0.20).
+
+### StayTuned on the ESP32 hardware
 
 1. Copy the downloaded `.bin` file onto the root of the device's SD card.
 2. On the device, open the gear menu → **About** → **Update Firmware from SD**.
@@ -40,10 +61,12 @@ Each version folder under [`releases/rf-board/`](releases/rf-board/) contains:
 - `USER_GUIDE.md` — the user guide matching that version
 - `RELEASE_NOTES.md` — what changed in that version
 
-To update the RF Board from StayTuned:
+To update the RF Board from StayTuned (the StayTuned Controller board can also
+download the file itself, see [above](#staytuned-controller-board)):
 
 1. Copy `rf_board-X.Y.hex` onto the root of the SD card.
-2. Open the gear menu → **About** → **RF Meter FW** and select the file.
+2. Open the gear menu → **About** → **RF Board FW** (**RF Meter FW** in some
+   versions) and select the file.
 3. When the update has finished, check that the RF Board shows the new version.
 
 This needs a StayTuned version **newer than v1.1.35**, or **newer than v2.0.14**
